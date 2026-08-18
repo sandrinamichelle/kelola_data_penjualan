@@ -19,4 +19,4 @@ Kumpulan program sederhana namun berguna untuk mencatat, mengolah, merapikan, da
 ---
 
 ## 🙏 Tujuan dibuat:
-Melatih kemampuan menulis kode yang rapi, mudah dipahami, siap pakai sungguhan — langkah demi langkah meraih impian punya laptop sendiri dan bisa membahagiakan Ayah serta Ibu tercinta! ❤️💻🎁
+Melatih kemampuan menulis kode yang rapi, mudah dipahami❤️💻🎁
